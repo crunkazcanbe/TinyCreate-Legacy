@@ -1,0 +1,16 @@
+{
+  "type": "forge:ore_shapeless",
+  "ingredients": [
+    {
+      "item": "create:pulse_extender"
+    },
+    {
+      "type": "forge:ore_dict",
+      "ore": "itemSilicon"
+    }
+  ],
+  "result": {
+    "item": "tinycreate:tiny_pulse_extender",
+    "count": 8
+  }
+}

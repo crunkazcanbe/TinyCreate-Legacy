@@ -1,0 +1,12 @@
+[{
+  "modid": "tinycreate",
+  "name": "TinyCreate Legacy",
+  "description": "A 1.12.2 port of TinyCreate: Create-flavoured tiny components for Tiny Redstone panels - Tiny Redstone Links that talk to Create Legacy+ Redstone Links, Tiny Analog Lever, Tiny Eight Segment display, Tiny Pulse Extender, Tiny Pulse Timer, Tiny Redstone Inductor and Tiny Redstone Accumulator. LGPL-3.0-only. PREVIEW.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/DFined/TinyCreate",
+  "authorList": ["DFined (TinyCreate)", "Pride (1.12.2 port)"],
+  "credits": "TinyCreate by DFined; Tiny Redstone by dannydjdk; Create by simibubi & the Creators of Create; Create Legacy by Siepert123 / Melon Studios. Made with AI (Claude Opus 5.5), directed by Josie.",
+  "dependencies": ["tinyredstone", "create"],
+  "requiredMods": ["tinyredstone", "create"]
+}]
