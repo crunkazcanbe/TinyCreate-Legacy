@@ -55,6 +55,6 @@ Found something broken? **[Open an issue](../../issues/new?template=bug_report.m
   item models and language strings are reused (converted to 1.12 formats); the Java code is re-implemented.
 - Builds on **Tiny Redstone** by **dannydjdk** (GPL-3.0-or-later) and on **Create** (simibubi & the Creators of
   Create, MIT) through **Create Legacy** (Siepert123 / Melon Studios, MIT). Neither is bundled.
-- This port is **LGPL-3.0** — see `LICENSE` (LGPL), `LICENSE-GPL-3.0` and `NOTICE.md`. Not affiliated with or
+- This port is **LGPL-3.0** — see `LICENSE` (LGPL), `COPYING.LESSER` + `COPYING` and `NOTICE.md`. Not affiliated with or
   endorsed by the original authors.
 - Made with AI (Claude Opus 5.5), directed by Josie. Built with Claude Code and Blockbench.
